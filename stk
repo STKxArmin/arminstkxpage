@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dein Clan-Name - Offizielle Webseite</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo">Dein Clan-Logo</div>
+        <nav>
+            <ul>
+                <li><a href="#">Startseite</a></li>
+                <li><a href="#">Mitglieder</a></li>
+                <li><a href="#">Turniere</a></li>
+                <li><a href="#">Über uns</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <h1>Willkommen bei [Dein Clan-Name]!</h1>
+            <p>Schließe dich uns an und dominiere das Schlachtfeld.</p>
+            <a href="[DEIN-DISCORD-EINLADUNGSLINK]" class="cta-button">Jetzt auf Discord beitreten</a>
+        </section>
+        
+        <section class="content-section">
+            <h2>Aktuelle News</h2>
+            <div class="news-item">
+                <h3>Neues Turnier angekündigt!</h3>
+                <p>Macht euch bereit für unser nächstes internes Turnier. Details folgen bald!</p>
+            </div>
+            <div class="news-item">
+                <h3>Neues Clan-Mitglied</h3>
+                <p>Wir heißen unser neuestes Mitglied [Name des neuen Mitglieds] herzlich willkommen!</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Dein Clan-Name. Alle Rechte vorbehalten.</p>
+        <div class="social-links">
+            <a href="[DEIN-DISCORD-LINK]">Discord</a> | <a href="[DEIN-TWITTER-LINK]">Twitter</a>
+        </div>
+    </footer>
+</body>
+</html>
